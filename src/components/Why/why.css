@@ -1,0 +1,46 @@
+.why-width{
+    width: 90vw;
+}
+.why{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.listss{
+    display: grid;
+    height: 50%;
+    
+
+    
+    
+    
+}
+.li{
+    list-style: none;
+    
+}
+.li::before {
+  content: "✔"; /* Unicode for check mark */
+  color: black;  /* You can change color */
+  margin-right: 8px;
+  font-weight: dark grey;
+}
+
+@media screen  and (min-width:552px) {
+   .listss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+} 
+}
+
+@media screen  and (min-width:992px) {
+   .listss{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+} 
+}

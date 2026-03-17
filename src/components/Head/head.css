@@ -1,0 +1,40 @@
+.head1-width{
+    width: 90vw;
+}
+.head{
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.head-width{
+    width: 250px;
+}
+.img1{
+    width: 200px;
+}
+
+
+
+
+@media screen and (min-width:998px) {
+    .head{
+        display: flex;
+    }
+    .head-width{
+    width: 300px;
+}
+}
+
+
+@media screen and (min-width:578px) {
+    .head{
+        display: flex;
+    }
+    .head-width{
+    width: 300px;
+}
+.head{
+    grid-template-columns: 1fr;
+}
+}

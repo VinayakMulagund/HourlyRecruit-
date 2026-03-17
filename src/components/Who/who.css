@@ -1,0 +1,52 @@
+
+.who-width{
+    width: 90vw;
+}
+.who{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.who-p{
+    
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+    
+    
+    
+}
+
+
+.pset1::before{
+    content: "<< "; /* add << mark */
+  color:dark grey;
+  font-size: small; /* optional: change color */
+  
+}
+.pset2::before{
+    content: "<< "; /* add << mark */
+  color:dark grey; 
+  font-size: small;/* optional: change color */
+  
+
+}
+@media screen and (min-width:576px) {
+   .who-p{
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+}
+
+@media screen and (min-width:992px) {
+   .who-p{
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+}
